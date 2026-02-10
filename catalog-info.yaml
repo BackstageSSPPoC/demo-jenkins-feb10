@@ -1,0 +1,17 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: demo-jenkins-feb10
+  description: Python app that displays time - named demo-jenkins-feb10
+  annotations:
+    github.com/project-slug: BackstageSSPPoC/demo-jenkins-feb10
+    backstage.io/techdocs-ref: dir:.
+    jenkins.io/job-full-name: Backstage_SSP_PoC/demo-jenkins-feb10/main
+    argocd/app-name: demo-jenkins-feb10
+    argocd/instance-name: main
+
+spec:
+  type: service
+  owner: development
+
+  lifecycle: experimental
